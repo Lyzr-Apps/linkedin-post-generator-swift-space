@@ -1,0 +1,43 @@
+{
+  "agent_name": "LinkedIn Post Generator Agent",
+  "agent_id": "698bf771b9de56aec2b46d70",
+  "agent_purpose": "linkedin_post_generator",
+  "description": "LinkedIn Post Generator Agent - Creates professional LinkedIn posts with generated images based on topic, tone, and target audience. Returns post content, metadata, and generated image artifact.",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Post Generator Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "{\n  \"post_text\": \"Curious how AI is transforming our daily workflows? \ud83d\ude80\n\nWhether you're a tech enthusiast or just starting your automation journey, the ways AI streamlines tasks and fuels innovation are game-changing. From automating repetitive chores to predicting customer trends\u2014AI is quietly making us more productive and creative.\n\nAdapting to these changes means more than installing new tools; it requires fresh thinking and a willingness to upskill.\n\nHow has AI reshaped your professional routine this year?\n\n#AI #Productivity #Innovation #Automation #FutureOfWork\",\n  \"tone_used\": \"Educational\",\n  \"character_count\": 572,\n  \"hashtags\": [\"#AI\", \"#Productivity\", \"#Innovation\", \"#Automation\", \"#FutureOfWork\"],\n  \"image_description\": \"A modern office setting with professionals collaborating around a digital display showcasing AI-driven analytics, graphs, and automation icons, with an approachable and futuristic atmosphere. [See example: https://url-shortner.studio.lyzr.ai/ac1df7ae]\"\n}",
+  "test_error": "Response not valid JSON: Invalid control character at: line 2 column 70 (char 71)"
+}

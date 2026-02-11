@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "agent_id": "698bf771b9de56aec2b46d70",
+      "name": "LinkedIn Post Generator Agent",
+      "type": "single",
+      "purpose": "linkedin_post_generator",
+      "has_image_output": true,
+      "has_voice_output": false,
+      "has_file_output": false
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": [],
+  "workflow_created": true,
+  "creation_timestamp": "2026-02-11T00:00:00Z"
+}
